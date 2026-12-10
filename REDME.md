@@ -154,6 +154,6 @@ Through this project, I practised:
 
 ## 👨‍💻 Author
 
-Gitub:praveensingh-hash
+Gitub:praveensingh18-hash
 
 Developed as a C programming project to strengthen fundamental programming skills.
